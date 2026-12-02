@@ -21,8 +21,8 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 # Program to implement the Decision Tree Classifier Model
 # for Predicting Employee Churn.
 
-# Developed by: Hema Ashvitha K
-# RegisterNumber: 212224020015
+# Developed by: Prasanna I
+# RegisterNumber: 212223220079
 
 import pandas as pd
 import matplotlib.pyplot as plt
